@@ -13,46 +13,38 @@
 
 - Docker
 - Docker Compose
-
 - Remote - Containers拡張機能 (VS Codeでする場合)
 
 ## 環境のセットアップ
-
 ### 方法1: コマンドラインから起動
-
 1. Docker環境をビルドして起動
      ```bash
     docker-compose build
     docker-compose up -d
     ```
-
 2. コンテナにアクセス
     ```bash
     docker exec -it linux-dev bash
     ```
-
 3. 作業完了後、環境を停止
     ```bash
     docker-compose down
     ```
+![image](https://github.com/user-attachments/assets/f0ff5f64-2811-4bf6-bafb-c0c730ba767b)
 
 ### 方法2: VS Codeを使用
-
 1. リポジトリをクローン
     ```bash
    git clone [リポジトリURL]
    cd [リポジトリ名]
    ```
-
 2. VS Codeでフォルダを開く
    ```bash
    code .
    ```
 
 3. コマンドパレットを開く (`F1`キー または `Ctrl+Shift+P`)
-
 4. `Remote-Containers: Reopen in Container`を選択
-
 5. VS Codeが自動的にコンテナをビルドして接続します
 
 ## インストール済みのC言語開発ツール
