@@ -134,7 +134,7 @@ int game_loop(void *param)
 }
 ```
 ---------------
-## 機能一覧
+## ⭐機能一覧⭐
 
 ### 初期化・設定
 - `void *mlx_init(void)`: ライブラリを初期化し、X-Serverとの接続を確立
