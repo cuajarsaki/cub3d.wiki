@@ -10,6 +10,6 @@ XQuartzのアプリを起動＞設定＞セキュリティ＞「Allow connection
 
 3. ターミナルでxhost設定する<br>
 Macのターミナルで下記コマンド実行。<br>
-`xhost +localhost<br>
-`
+`xhost +localhost
+`<br>
 4. 通常通りdocker起動<br>
